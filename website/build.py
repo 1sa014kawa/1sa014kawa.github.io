@@ -197,7 +197,7 @@ def news_row(item, lang):
             raise FileNotFoundError(f'Missing news photo: {filename}')
         src = tr(lang, 'assets/', '../assets/') + quote(filename)
         photo = (f'<a class="news-photo" href="{ESC(src)}"><img src="{ESC(src)}" '
-                 f'width="{int(image["width"])}" height="{int(image["height"])}" '
+                 f'width="48" height="{round(48 * int(image["height"]) / int(image["width"]))}" '
                  f'alt="{ESC(content["photo_alt"])}" loading="lazy"></a>')
 
     description = f'<p>{ESC(content["description"])}</p>' if content.get('description') else ''

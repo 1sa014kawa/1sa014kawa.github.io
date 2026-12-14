@@ -73,7 +73,7 @@ h3 { font-weight: 500; }
 .news-content { min-width: 0; overflow-wrap: anywhere; }
 .news-content h3 { font: 500 19px/1.6 var(--sans); margin: 0; }
 .news-content p { margin: 8px 0 0; font-size: 14px; color: var(--muted); }
-.news-photo { display: block; width: min(100%, 38rem); margin: 12px 0; }
+.news-photo { display: block; width: 48px; max-width: 100%; margin: 8px 0; }
 .news-photo img { display: block; width: 100%; height: auto; }
 /* Keep the full text on Home, with less space between entries than in the archive. */
 .news-section { padding: 24px 0 28px; }
@@ -84,7 +84,6 @@ h3 { font-weight: 500; }
 .news-section .news-meta { padding-top: 2px; }
 .news-section .news-content h3 { font-size: 16px; line-height: 1.5; }
 .news-section .news-content p { margin-top: 4px; font-size: 13px; line-height: 1.65; }
-.news-section .news-photo { width: 64px; max-width: 100%; margin: 8px 0; }
 @media (min-width: 761px) {
   .news-section .news-content:has(.news-photo) { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 20px; align-content: start; }
   .news-section .news-photo { grid-area: 1 / 2 / 4 / 3; align-self: start; margin: 0; }
