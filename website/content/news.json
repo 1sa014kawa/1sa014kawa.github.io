@@ -21,7 +21,7 @@
     "id": "wlds2-2026",
     "date": "2026-11-27",
     "site_languages": ["en", "ja"],
-    "url": "https://wlds-2-workshop.ishikawa-isao-5s.chatgpt.site/",
+    "url": "/wlds2/",
     "photo": {"file": "wlds2-group.webp", "width": 1600, "height": 1200},
     "en": {
       "label": "Workshop",

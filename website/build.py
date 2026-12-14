@@ -468,6 +468,7 @@ def main():
     for source in material_files:
         shutil.copy(source, DIST / 'files/materials' / source.name)
     shutil.copytree(ROOT / 'assets', DIST / 'assets', dirs_exist_ok=True)
+    shutil.copytree(ROOT / 'wlds2', DIST / 'wlds2', dirs_exist_ok=True)
     for lang, filename in [('en', 'publications-en.bib'), ('ja', 'publications.bib')]:
         bibliography = '\n\n'.join(p['_bibtex'] for p in PAPERS if visible(p, lang) and is_publication(p))
         (DIST / 'files' / filename).write_text(bibliography + '\n', encoding='utf-8')
