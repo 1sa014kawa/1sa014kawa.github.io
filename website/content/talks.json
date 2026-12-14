@@ -1,0 +1,886 @@
+[
+  {
+    "category": "other",
+    "title": "Koopman作用素の準同型性を用いたロバストな力学系の学習について",
+    "title_lang": "ja",
+    "venue": "数理・情報系研究集会 @ 高知 · 高知文化プラザかるぽーと",
+    "venue_lang": "ja",
+    "date": "2026-11-06",
+    "site_languages": ["en", "ja"],
+    "url": "https://sites.google.com/view/math-info-mini-workshop/home/202611"
+  },
+  {
+    "category": "invited",
+    "title": "力学系の局所構造のデータ駆動的な解析",
+    "title_lang": "ja",
+    "venue": "A New Phase in the Theory, Practice, and Application of Numerical Methods: Toward High Reliability and Resource Efficiency, Research Institute for Mathematical Sciences, Kyoto University",
+    "venue_ja": "RIMS共同研究（公開型） 数値計算法の理論・実践・応用の新局面",
+    "date": "2026-10-28",
+    "site_languages": ["en", "ja"],
+    "researchmap_id": "55364065",
+    "url": "https://rims2026.fpark.tmu.ac.jp/",
+    "slides": "https://researchmap.jp/1sa014kawa/presentations/55364065/attachment_file.pdf",
+    "slides_kind": "slides"
+  },
+  {
+    "category": "invited",
+    "title": "局所力学系のデータ駆動解析とその応用",
+    "title_lang": "ja",
+    "venue": "基礎数学セミナー · 武蔵野研究開発センタ",
+    "venue_lang": "ja",
+    "date": "2026-09-15",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "54985609"
+  },
+  {
+    "category": "invited",
+    "title": "Dynamical rigidity of maps inducing bounded composition operators",
+    "venue": "Special Lecture, Functional Analysis Section, 2026 Autumn Meeting of the Mathematical Society of Japan, Kobe University",
+    "date": "2026-09-03",
+    "researchmap_id": "54827868",
+    "slides": "https://researchmap.jp/1sa014kawa/presentations/54827868/attachment_file.pdf"
+  },
+  {
+    "category": "other",
+    "title": "Data-driven analysis of local dynamics and applications",
+    "venue": "The 3rd NCTS-iTHEMS Joint Workshop on Theoretical, Mathematical, and Computational Sciences, National Taiwan University, Taipei",
+    "date": "2026-08-18"
+  },
+  {
+    "category": "other",
+    "title": "Finite-dimensional approximations of push-forwards on locally analytic functionals",
+    "venue": "ICM 2026 Short Communications, Section 9 (Dynamics)",
+    "date": "2026-07-24"
+  },
+  {
+    "category": "poster",
+    "title": "Finite-dimensional approximations of push-forwards on locally analytic functionals",
+    "venue": "Computational Dynamics, FoCM 2026",
+    "date": "2026-07-18"
+  },
+  {
+    "category": "other",
+    "title": "Composition operators on functional quasi-Banach spaces and their applications in data-driven analysis of dynamical systems",
+    "title_lang": "en",
+    "venue": "Operator Theory Seminar · Universidade Estadual de Campinas",
+    "venue_lang": "en",
+    "date": "2026-04-30",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "53545192"
+  },
+  {
+    "category": "invited",
+    "title": "Finite-dimensional approximation of push-forwards via jets and data",
+    "title_lang": "en",
+    "venue": "CAM Colloquium · The Center for Applied Mathematics, Cornell University",
+    "venue_lang": "en",
+    "date": "2026-04-17",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "53501072"
+  },
+  {
+    "category": "invited",
+    "title": "Finite-dimensional approximation of push-forward via jets",
+    "title_lang": "en",
+    "venue": "Geometric analysis seminar · Department of Mathematics, University of Oregon",
+    "venue_lang": "en",
+    "date": "2026-04-07",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "53501037"
+  },
+  {
+    "category": "invited",
+    "title": "Finite dimensional-approximation of push-forwards on locally analytic functionals",
+    "title_lang": "en",
+    "venue": "Academic Forum of the Institute of Science and Technology for Brain-inspired Intelligence · Institute of Science and Technology for Brain-inspired Intelligence, Fudan University",
+    "venue_lang": "en",
+    "date": "2026-01-05",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "53501961"
+  },
+  {
+    "category": "invited",
+    "title": "解析汎函数上の押し出し写像の有限次元近似と力学系のデータ駆動解析 への応用について",
+    "title_lang": "ja",
+    "venue": "第6回 富山応用数学セミナー · 富山大学",
+    "venue_lang": "ja",
+    "date": "2025-11-21",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "51803846"
+  },
+  {
+    "category": "poster",
+    "title": "p進数を用いた単語埋め込みについて",
+    "title_lang": "ja",
+    "venue": "第28回情報論的学習理論ワークショップ （IBIS2025） · 那覇文化芸術劇場なはーと（沖縄）",
+    "venue_lang": "ja",
+    "date": "2025-11-13",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "51803833",
+    "slides": "https://researchmap.jp/1sa014kawa/presentations/51803833/attachment_file.pdf",
+    "slides_kind": "poster",
+    "presentation_kind": "poster",
+    "authors": [
+      "三原朋樹",
+      "石川勲",
+      "横井祥"
+    ]
+  },
+  {
+    "category": "invited",
+    "title": "On finite-dimensional approximations of push-forwards on analytic functionals and applications to data-driven analysis of dynamical systems",
+    "title_lang": "en",
+    "venue": "Geometry, Topology and Numerical Analysis 2025 · Kyushu University Nihonbashi Satellite",
+    "venue_lang": "en",
+    "date": "2025-11-08",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "51803832",
+    "title_ja": "解析汎函数上の押し出しの有限次元近似と力学系のデータ駆動解析への応用について",
+    "venue_ja": "幾何と数値解析2025 · 九州大学日本橋サテライト"
+  },
+  {
+    "category": "invited",
+    "title": "Finite dimensional approximations of push-forwards on analytic functionals and applications to data-driven analysis of dynamical systems",
+    "title_lang": "en",
+    "venue": "RIMS Workshop on Number Theory, Geometry, Randomness and their development",
+    "venue_lang": "en",
+    "date": "2025-10-29",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "51803811",
+    "title_ja": "解析汎函数上の押し出し写像の有限次元近似と力学系のデータ駆動解析 への応用について",
+    "venue_ja": "RIMS 共同研究(公開型) 数論・幾何・ランダムネスとその展開"
+  },
+  {
+    "category": "invited",
+    "title": "Finite dimensional approximations of push-forwards on analytic functionals",
+    "title_lang": "en",
+    "venue": "NAXYS Seminar · Université de Namur",
+    "venue_lang": "en",
+    "date": "2025-10-21",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "51803801"
+  },
+  {
+    "category": "other",
+    "title": "Finite dimensional approximations of push-forwards on analytic functionals",
+    "title_lang": "en",
+    "venue": "Japan-Italy Workshop on Learning Dynamical Systems",
+    "venue_lang": "en",
+    "date": "2025-10-09",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "51803703"
+  },
+  {
+    "category": "invited",
+    "title": "Data-driven estimation of the Koopman operator in reproducing kernel rigged Hilbert spaces and its applications",
+    "title_lang": "en",
+    "venue": "2025 RIMS symposium: 13th Mathematical aspects of quantum fields and related topics",
+    "venue_lang": "en",
+    "date": "2025-06-26",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "51803600"
+  },
+  {
+    "category": "invited",
+    "title": "JetEDMD -- Theory and Applications --",
+    "title_lang": "en",
+    "venue": "RICOS Seminar",
+    "venue_lang": "en",
+    "date": "2025-05-26",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "51803561",
+    "title_ja": "JetEDMDの理論と応用",
+    "venue_ja": "RICOSセミナー · 東京都中央区銀座7丁目13-15 銀座ユニーク7丁目店 N303 室"
+  },
+  {
+    "category": "other",
+    "title": "局所解析汎函数上の押し出し写像の有限次元近似とその応用",
+    "title_lang": "ja",
+    "venue": "関数空間論に基づく深層学習の理論と応用",
+    "venue_lang": "ja",
+    "date": "2025-03-28",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "50072919"
+  },
+  {
+    "category": "invited",
+    "title": "局所解析汎函数上の押し出し写像のデータ駆動的な有限次元近似",
+    "title_lang": "ja",
+    "venue": "Koopman Operators Meets Data",
+    "venue_lang": "en",
+    "date": "2025-03-11",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "50072299"
+  },
+  {
+    "category": "poster",
+    "title": "On finite-dimensional approximations of push-forwards on locally analytic functionals",
+    "title_lang": "en",
+    "venue": "Workshop on Dynamical Systems and Machine Learning",
+    "venue_lang": "en",
+    "date": "2025-02-18",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "50072291"
+  },
+  {
+    "category": "invited",
+    "title": "解析的な写像から定まる局所解析汎函数上の押し出しの有限次元近似について",
+    "title_lang": "ja",
+    "venue": "第4回数理解析若手交流会",
+    "venue_lang": "ja",
+    "date": "2024-12-21",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "50072281"
+  },
+  {
+    "category": "invited",
+    "title": "解析的な写像から定まる局所解析汎函数上の押し出しの有限次元近似と力学系のデータ駆動解析への応用について",
+    "title_lang": "ja",
+    "venue": "京都大学応用数学セミナー",
+    "venue_lang": "ja",
+    "date": "2024-11-19",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "50072273"
+  },
+  {
+    "category": "other",
+    "title": "局所解析汎函数上の押し出し写像による力学系のデータ駆動近似について",
+    "title_lang": "ja",
+    "venue": "数理・情報系研究集会@愛媛大学",
+    "venue_lang": "ja",
+    "date": "2024-11-06",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "50072270"
+  },
+  {
+    "category": "poster",
+    "title": "局所解析汎函数上の押し出しの有限次元近似について",
+    "title_lang": "ja",
+    "venue": "第27回情報論的学習理論ワークショップ",
+    "venue_lang": "ja",
+    "date": "2024-11-05",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "50072258"
+  },
+  {
+    "category": "poster",
+    "title": "同時群同変モデルの表現論的な構成的普遍近似定理",
+    "title_lang": "ja",
+    "venue": "第27回情報論的学習理論ワークショップ",
+    "venue_lang": "ja",
+    "date": "2024-11-05",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "50072244",
+    "presentation_kind": "poster",
+    "authors": [
+      "園田翔",
+      "橋本悠香",
+      "石川勲",
+      "池田正弘"
+    ]
+  },
+  {
+    "category": "other",
+    "title": "局所解析汎函数上の押し出し写像による力学系のデータ駆動近似について",
+    "title_lang": "ja",
+    "venue": "数理・情報研究交流会@沖縄",
+    "venue_lang": "ja",
+    "date": "2024-10-31",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "50072235"
+  },
+  {
+    "category": "invited",
+    "title": "局所解析汎函数上の押し出しの有限次元近似について",
+    "title_lang": "ja",
+    "venue": "第112回埼玉大学解析ゼミ",
+    "venue_lang": "ja",
+    "date": "2024-10-22",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "50072226"
+  },
+  {
+    "category": "other",
+    "title": "同時群同変モデルの統一的かつ構成的な普遍近似定理",
+    "title_lang": "ja",
+    "venue": "日本応用数理学会2024年度年会",
+    "venue_lang": "ja",
+    "date": "2024-09-16",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "50072224",
+    "presentation_kind": "oral",
+    "authors": [
+      "園田 翔",
+      "橋本 悠香",
+      "石川 勲",
+      "池田 正弘"
+    ]
+  },
+  {
+    "category": "other",
+    "title": "局所解析汎函数上の押し出しの有限次元近似について",
+    "title_lang": "ja",
+    "venue": "日本応用数理学会2024年度年会",
+    "venue_lang": "ja",
+    "date": "2024-09-15",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "50072216"
+  },
+  {
+    "category": "invited",
+    "title": "Skolem–Mahler–Lech の定理の紹介 〜p進解析の入門を添えて〜",
+    "title_lang": "ja",
+    "venue": "オートマトン理論 若手の会",
+    "venue_lang": "ja",
+    "date": "2024-08-30",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "50072202"
+  },
+  {
+    "category": "other",
+    "title": "Koopman operators with intrinsic observables in rigged reproducing kernel Hilbert spaces",
+    "title_lang": "en",
+    "venue": "2024 International Workshop on Function Theory, Operator Theory and Applications",
+    "venue_lang": "en",
+    "date": "2024-06-21",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "50072126",
+    "presentation_kind": "oral",
+    "authors": [
+      "Isao Ishikawa",
+      "Yuka Hashimoto",
+      "Masahiro Ikeda",
+      "Yoshinobu Kawahara"
+    ]
+  },
+  {
+    "category": "other",
+    "title": "局所解析的汎函数上の押し出しの有限次元近似について",
+    "title_lang": "ja",
+    "venue": "データ解析の数理ワークショップ：力学系・トポロジー・機械学習の協奏",
+    "venue_lang": "ja",
+    "date": "2024-06-07",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "50072108"
+  },
+  {
+    "category": "other",
+    "title": "力学系から定まる局所解析汎函数上の押し出しの有限次元近似について",
+    "title_lang": "ja",
+    "venue": "RIMS 共同研究（公開型）「力学系の理論と応用」",
+    "venue_lang": "ja",
+    "date": "2024-06-03",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "50072097"
+  },
+  {
+    "category": "poster",
+    "title": "On finite-dimensional approximations for push-forwards of locally analytic functionals and truncations of least-squares polynomials",
+    "title_lang": "en",
+    "venue": "Second RIKEN AIP - IIT Joint Workshop on Machine Learning and AI",
+    "venue_lang": "en",
+    "date": "2024-05-20",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "50072065"
+  },
+  {
+    "category": "poster",
+    "title": "Koopman-based generalization bound: New aspect for full-rank weights",
+    "title_lang": "en",
+    "venue": "The Twelfth International Conference on Learning Representations",
+    "venue_lang": "en",
+    "date": "2024-05-10",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "50072047",
+    "presentation_kind": "poster",
+    "authors": [
+      "Yuka Hashimoto",
+      "Sho Sonoda",
+      "Isao Ishikawa",
+      "Atsushi Nitanda",
+      "Taiji Suzuki"
+    ]
+  },
+  {
+    "category": "poster",
+    "title": "データ解析を見据えたKoopman作用素の包括的な理論研究",
+    "title_lang": "ja",
+    "venue": "ACT-X 数理情報のフロンティア 第2回成果報告会",
+    "venue_lang": "ja",
+    "date": "2024-04-26",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "50072013",
+    "slides": "https://researchmap.jp/1sa014kawa/presentations/50072013/attachment_file.pdf",
+    "slides_kind": "poster"
+  },
+  {
+    "category": "invited",
+    "title": "Composition operators on reproducing kernel Hilbert spaces and applications to data analysis",
+    "venue": "2024 Taiwan Mathematical Society Annual Meeting, National Chengchi University",
+    "date": "2024-01-22",
+    "researchmap_id": "47768765"
+  },
+  {
+    "category": "other",
+    "title": "重み付き合成作用素の有界性と力学系の安定性について",
+    "title_lang": "ja",
+    "venue": "One day workshop on harmonic analysis and PDE",
+    "venue_lang": "en",
+    "date": "2023-12-23",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "44339410"
+  },
+  {
+    "category": "other",
+    "title": "JetDMD: Rigged再生核Hilbert空間におけるデータ駆動型Koopman固有展開",
+    "title_lang": "ja",
+    "venue": "数理・情報系研究集会 · 広島大学",
+    "venue_lang": "ja",
+    "date": "2023-11-16",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "44339407"
+  },
+  {
+    "category": "invited",
+    "title": "可逆ニューラルネットワークの表現力について",
+    "title_lang": "ja",
+    "venue": "ipi - ダイキン シンポジウム",
+    "venue_lang": "ja",
+    "date": "2023-10-24",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "44339411"
+  },
+  {
+    "category": "other",
+    "title": "JetDMD: Rigged再生核Hilbert空間におけるデータ駆動型Koopman固有展開",
+    "title_lang": "ja",
+    "venue": "数理情報研究交流会 · 秋田大学",
+    "venue_lang": "ja",
+    "date": "2023-10-11",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "44339408"
+  },
+  {
+    "category": "other",
+    "title": "Banditフィードバックによる力学系の構造推定",
+    "title_lang": "ja",
+    "venue": "情報論的学習理論と機械学習研究会 · はこだて未来大学",
+    "venue_lang": "ja",
+    "date": "2023-03-03",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "42258181"
+  },
+  {
+    "category": "other",
+    "title": "Bounded weighted composition operators on functional quasi-Banach spaces and stability of dynamical systems",
+    "venue": "RIMS Workshop “Research on Real, Complex and Functional Analysis from the Perspective of Reproducing Kernel Hilbert Spaces”, Kyoto University",
+    "date": "2022-10-28",
+    "researchmap_id": "42258182"
+  },
+  {
+    "category": "poster",
+    "title": "Dynamic Structure Estimation from Bandit Feedback",
+    "venue": "Third Symposium on Machine Learning and Dynamical Systems, Fields Institute, Toronto in Canada",
+    "date": "2022-09-27"
+  },
+  {
+    "category": "invited",
+    "title": "Bounded weighted Koopman operators on functional quasi-Banach spaces and stability of dynamical systems",
+    "venue": "Dartmouth Functional Analysis Seminar, Dartmouth College",
+    "date": "2022-09-22",
+    "researchmap_id": "42257226"
+  },
+  {
+    "category": "other",
+    "title": "Bounded weighted composition operators on functional quasi-Banach spaces and stability of dynamical systems",
+    "venue": "RIMS Workshop “Development and Applications of Dynamical Systems”, Kyoto University",
+    "date": "2022-06-07",
+    "researchmap_id": "42258184"
+  },
+  {
+    "category": "invited",
+    "title": "可逆ニューラルネットワークの表現力について",
+    "title_lang": "ja",
+    "venue": "数理情報科学セミナー · 広島大学",
+    "venue_lang": "ja",
+    "date": "2021-11-17",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "42257227"
+  },
+  {
+    "category": "other",
+    "title": "Bounded weighted composition operators on functional quasi-Banach spaces and stability of dynamical systems",
+    "title_lang": "en",
+    "venue": "実解析シンポジウム2021 · Online",
+    "venue_lang": "ja",
+    "date": "2021-10-30",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "42258186"
+  },
+  {
+    "category": "other",
+    "title": "Bounded composition operators on functional quasi-Banach spaces and stability of dynamical systems",
+    "venue": "13th ISAAC Congress · Online",
+    "date": "2021-08-04",
+    "researchmap_id": "42258187"
+  },
+  {
+    "category": "other",
+    "title": "球対称な解析的正定値関数に付随するRKHS上のKoopman 作用素の有界性について",
+    "title_lang": "ja",
+    "venue": "若手数学者交流会 · Online",
+    "venue_lang": "ja",
+    "date": "2021-03-14",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "42258188"
+  },
+  {
+    "category": "invited",
+    "title": "On the Universality of Invertible Neural Networks",
+    "venue": "Workshop on Functional Inference and Machine Intelligence · Online",
+    "date": "2021-03-03",
+    "researchmap_id": "42257228"
+  },
+  {
+    "category": "poster",
+    "title": "Coupling-based Invertible Neural Networks Are Universal Diffeomorphism Approximators",
+    "venue": "Neural Information Processing Systems (NeurIPS2020)",
+    "date": "2020-12-09"
+  },
+  {
+    "category": "other",
+    "title": "Metrics on nonlinear dynamical systems via operator-valued reproducing kernel Hilbert spaces",
+    "venue": "2019 WINTER FESTA Episode 5, Hitotsubashi Hall",
+    "date": "2019-12-25",
+    "researchmap_id": "42258189"
+  },
+  {
+    "category": "invited",
+    "title": "On the boundedness of composition operators on reproducing kernel Hilbert spaces with analytic positive definite functions",
+    "venue": "Canada Mathematical Society Winter Meeting, Chelsea Hotel",
+    "date": "2019-12-08",
+    "researchmap_id": "42257229"
+  },
+  {
+    "category": "invited",
+    "title": "Metrics for dynamical systems via Perron-Frobenius operators on vector-valued RKHSs",
+    "venue": "Joint Workshop of BBDC, BZML and RIKEN AIP, Technische Universität Berlin",
+    "date": "2019-09-10",
+    "researchmap_id": "42257230"
+  },
+  {
+    "category": "invited",
+    "title": "On the boundedness of composition operators on reproducing kernel Hilbert spaces with analytic positive definite functions",
+    "venue": "Peking University",
+    "date": "2019-08-21",
+    "researchmap_id": "42257231"
+  },
+  {
+    "category": "invited",
+    "title": "解析的な正定値関数から定まる再生核Hilbert空間における合成作用素の有界性について",
+    "title_lang": "ja",
+    "venue": "京都力学系セミナー · 京都大学",
+    "venue_lang": "ja",
+    "date": "2019-08-05",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "42257232"
+  },
+  {
+    "category": "other",
+    "title": "On the boundedness of composition operators on reproducing kernel Hilbert spaces with analytic positive definite functions",
+    "venue": "12th ISAAC Congress, University of Aveiro",
+    "date": "2019-07-29",
+    "researchmap_id": "42258191"
+  },
+  {
+    "category": "invited",
+    "title": "非線形力学系から生成される時系列データの作用素論的側面からの研究",
+    "title_lang": "ja",
+    "venue": "愛媛大学代数セミナー · 愛媛大学",
+    "venue_lang": "ja",
+    "date": "2019-06-25",
+    "site_languages": [
+      "en",
+      "ja"
+    ],
+    "researchmap_id": "42257233"
+  },
+  {
+    "category": "other",
+    "title": "On the boundedness of composition operators on reproducing kernel Hilbert spaces with analytic positive definite functions",
+    "venue": "15th Harmonic analysis seminar, Chuo University",
+    "date": "2019-04-20",
+    "researchmap_id": "42258193"
+  },
+  {
+    "category": "poster",
+    "title": "Metric on nonlinear dynamical systems with Perron-Frobenius operators",
+    "venue": "The 1st SJTU CS–RIKEN AIP Joint Workshop on Machine Learning and Brain-like Intelligence, Shanghai in China · 7–8 Mar 2019",
+    "date": "2019-03-07"
+  },
+  {
+    "category": "invited",
+    "title": "Metric on nonlinear dynamical systems with Perron-Frobenius operators",
+    "venue": "Symposium on Machine Learning and Dynamical Systems, Imperial College London",
+    "date": "2019-02-11",
+    "researchmap_id": "42257234"
+  },
+  {
+    "category": "other",
+    "title": "On comparison of Gamma factors of Asai representations of GL₂",
+    "venue": "Number Theory Seminar at Waseda University, Waseda University",
+    "date": "2019-01-11",
+    "researchmap_id": "42258194"
+  },
+  {
+    "category": "poster",
+    "title": "Metric on nonlinear dynamical systems with Perron-Frobenius operators",
+    "venue": "The 32nd Conference on Neural Information Processing Systems (NeurIPS2018), Palais des Congrès de Montréal, Montreal in Canada",
+    "date": "2018-12-06"
+  },
+  {
+    "category": "poster",
+    "title": "Metric on nonlinear dynamical systems with Perron-Frobenius operators",
+    "venue": "The First Japan-Israel Machine Learning Workshop, Bar-Ilan University, Israel",
+    "date": "2018-11-19"
+  },
+  {
+    "category": "poster",
+    "title": "Metric on nonlinear dynamical systems with Perron-Frobenius operators",
+    "venue": "The 21th Information-Based Induction Science Workshop, Hokkaido citizen active center, Hokkaido in Japan",
+    "date": "2018-11-05"
+  },
+  {
+    "category": "poster",
+    "title": "An explicit representation for the global minimizer network",
+    "venue": "2018 International Conference on Machine Learning (ICML2018), Stockholmsmässan, Stockholm in Sweden",
+    "date": "2018-07-14"
+  },
+  {
+    "category": "other",
+    "title": "An invariant for the comparison of composition operators for reproducing kernel Hilbert spaces",
+    "venue": "Boston University/Keio University workshop 2018 Dynamical systems, Boston University",
+    "date": "2018-06-27",
+    "researchmap_id": "42258195"
+  },
+  {
+    "category": "other",
+    "title": "An invariant for the comparison of composition operators for reproducing kernel Hilbert spaces",
+    "venue": "13th SIAM East Asian Section Conference, Tokyo University",
+    "date": "2018-06-24",
+    "researchmap_id": "42258196"
+  },
+  {
+    "category": "other",
+    "title": "An invariant for the comparison of composition operators for reproducing kernel Hilbert spaces",
+    "venue": "Dynamical Systems -Interaction of Theory and Application-, Kyoto University",
+    "date": "2018-06-05",
+    "researchmap_id": "42258197"
+  },
+  {
+    "category": "other",
+    "title": "On explicit interpolation formulas of twisted triple product p-adic L-functions",
+    "venue": "Analytic and Arithmetic Theory of Automorphic Forms, Kyoto University",
+    "date": "2018-02-17",
+    "researchmap_id": "42258198"
+  },
+  {
+    "category": "other",
+    "title": "On explicit interpolation formulas of twisted triple product p-adic L-functions",
+    "venue": "Analytic and Arithmetic Theory of Automorphic Forms, Research Institute for Mathematical Science(RIMS), Kyoto University",
+    "date": "2018-01-17",
+    "researchmap_id": "42258199"
+  },
+  {
+    "category": "other",
+    "title": "On the construction of twisted triple product p-adic L-functions",
+    "venue": "Algebra Seminar, Department of Mathematics, Keio University",
+    "date": "2017-10-30",
+    "researchmap_id": "42258200"
+  },
+  {
+    "category": "poster",
+    "title": "On the construction of twisted triple product p-adic L-functions",
+    "venue": "Iwasawa2017, Tokyo University",
+    "date": "2017-07-25"
+  },
+  {
+    "category": "other",
+    "title": "Explicit computations of local period integrals for constructions of twisted triple product p-adic L-functions",
+    "venue": "4-th Kyoto conference on automorphic forms, Department of Mathematics, Kyoto University",
+    "date": "2017-06-18",
+    "researchmap_id": "42258201"
+  },
+  {
+    "category": "other",
+    "title": "On the construction of twisted triple product p-adic L-functions",
+    "venue": "Arithmetic and Modular Form Seminar, Department of Mathematics, Osaka University",
+    "date": "2017-06-09",
+    "researchmap_id": "42258202"
+  },
+  {
+    "category": "other",
+    "title": "On the construction of twisted triple product p-adic L-functions",
+    "venue": "Algebra Seminar, Mathematical Institute, Tohoku University",
+    "date": "2017-03-08",
+    "researchmap_id": "42258203"
+  },
+  {
+    "category": "other",
+    "title": "On the construction of twisted triple product p-adic L-functions",
+    "venue": "The 22th Young Mathematicians Conference on Algebra, Faculty of Science, Okayama University",
+    "date": "2017-03-02",
+    "researchmap_id": "42258204"
+  },
+  {
+    "category": "other",
+    "title": "On the construction of twisted triple product p-adic L-functions",
+    "venue": "The 10th Young Mathematicians Conference on Zeta Functions, Graduate School of Mathematics, Nagoya University",
+    "date": "2017-02-20",
+    "researchmap_id": "42258205"
+  },
+  {
+    "category": "other",
+    "title": "Integrals on p-adic upper half planes and Hida families over totally real fields",
+    "venue": "The 13th Sendai-Hiroshima Number Theory Conference, Mathematical Institute, Tohoku University",
+    "date": "2014-07-17",
+    "researchmap_id": "42258206"
+  },
+  {
+    "category": "other",
+    "title": "Integrals on p-adic upper half planes and Hida families over totally real fields",
+    "venue": "Mini-Workshop on Iwasawa theory, Department of Mathematics, Kyoto University",
+    "date": "2014-04-04",
+    "researchmap_id": "42258207"
+  },
+  {
+    "category": "other",
+    "title": "Integrals on p-adic upper half planes and Hida families over totally real fields",
+    "venue": "The 7th Young Mathematicians Conference on Zeta Functions, Graduate School of Mathematics, Nagoya University",
+    "date": "2014-02-14",
+    "researchmap_id": "42258208"
+  }
+]

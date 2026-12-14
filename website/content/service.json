@@ -1,0 +1,199 @@
+{
+  "editorial": [],
+  "organization": [
+    {
+      "id": "workshop-learning-dynamical-system-2-2026",
+      "start_date": "2026-11-25",
+      "end_date": "2026-11-27",
+      "title": "2nd Workshop on Learning Dynamical System",
+      "title_lang": "en",
+      "site_languages": [
+        "en",
+        "ja"
+      ],
+      "url": "https://wlds-2-workshop.ishikawa-isao-5s.chatgpt.site/",
+      "url_label": {
+        "en": "Website",
+        "ja": "ウェブサイト"
+      }
+    },
+    {
+      "id": "math-info-mini-workshop-202606",
+      "start_date": "2026-06-18",
+      "end_date": "2026-06-19",
+      "title": "数理・情報系研究集会 @ 京都大学",
+      "title_lang": "ja",
+      "site_languages": [
+        "en",
+        "ja"
+      ],
+      "url": "https://sites.google.com/view/math-info-mini-workshop/home/202606?authuser=0",
+      "url_label": {
+        "en": "Website",
+        "ja": "ウェブサイト"
+      }
+    },
+    {
+      "id": "workshop-learning-dynamical-system-2026",
+      "start_date": "2026-03-19",
+      "end_date": "2026-03-21",
+      "title": "1st Workshop on Learning Dynamical System",
+      "title_lang": "en",
+      "site_languages": [
+        "en",
+        "ja"
+      ],
+      "url": "https://sites.google.com/kyoto-u.ac.jp/wlds2026/home",
+      "url_label": {
+        "en": "Website",
+        "ja": "ウェブサイト"
+      }
+    },
+    {
+      "id": "mlds-deds-2026",
+      "start_date": "2026-02-09",
+      "end_date": "2026-02-13",
+      "title": "5th Symposium on Machine Learning and Dynamical Systems (MLDS 5) & Differential Equations for Data Science (DEDS 2026)",
+      "title_lang": "en",
+      "site_languages": [
+        "en",
+        "ja"
+      ],
+      "url": "https://sites.google.com/view/mlds-deds-2026/%E3%83%9B%E3%83%BC%E3%83%A0",
+      "url_label": {
+        "en": "Website",
+        "ja": "ウェブサイト"
+      }
+    },
+    {
+      "id": "japan-italy-learning-dynamical-systems-2025",
+      "start_date": "2025-10-09",
+      "end_date": "2025-10-10",
+      "title": "Japan-Italy Workshop on Learning Dynamical Systems",
+      "title_lang": "en",
+      "site_languages": [
+        "en",
+        "ja"
+      ],
+      "url": "https://researchmap.jp/1sa014kawa/academic_contribution/51803695/attachment_file.pdf",
+      "url_label": {
+        "en": "Program · PDF",
+        "ja": "プログラム · PDF"
+      }
+    },
+    {
+      "id": "padic-numbers-data-analysis-2025",
+      "start_date": "2025-10-01",
+      "end_date": "2025-10-02",
+      "title": "Study Group: p-adic numbers and data analysis",
+      "title_ja": "勉強会「p進数とデータ解析」",
+      "title_lang": "en",
+      "site_languages": [
+        "en",
+        "ja"
+      ],
+      "url": "https://sites.google.com/kyoto-u.ac.jp/p-adic-data-analysis/jp",
+      "url_en": "https://sites.google.com/kyoto-u.ac.jp/p-adic-data-analysis/en",
+      "url_label": {
+        "en": "Website",
+        "ja": "ウェブサイト"
+      }
+    },
+    {
+      "id": "fluid-analysis-2025",
+      "start_date": "2025-06-12",
+      "end_date": "2025-06-13",
+      "title": "ワークショップ 数理・計算・データに基づく流体解析の最前線",
+      "title_lang": "ja",
+      "site_languages": [
+        "en",
+        "ja"
+      ],
+      "url": "https://joint.imi.kyushu-u.ac.jp/post-18110/",
+      "url_label": {
+        "en": "Website",
+        "ja": "ウェブサイト"
+      }
+    },
+    {
+      "id": "deep-learning-function-spaces-2025",
+      "start_date": "2025-03-28",
+      "end_date": "2025-03-28",
+      "title": "関数空間論に基づく深層学習の理論と応用",
+      "title_lang": "ja",
+      "site_languages": [
+        "en",
+        "ja"
+      ],
+      "url": "https://researchmap.jp/1sa014kawa/academic_contribution/50072915/attachment_file.pdf",
+      "url_label": {
+        "en": "Program · PDF",
+        "ja": "プログラム · PDF"
+      }
+    },
+    {
+      "id": "math-info-mini-workshop-202411",
+      "start_date": "2024-11-06",
+      "end_date": "2024-11-07",
+      "title": "数理・情報系研究集会 @ 愛媛大学",
+      "title_lang": "ja",
+      "site_languages": [
+        "en",
+        "ja"
+      ],
+      "url": "https://sites.google.com/view/math-info-mini-workshop-202411",
+      "url_label": {
+        "en": "Website",
+        "ja": "ウェブサイト"
+      }
+    },
+    {
+      "id": "mathematics-data-analysis-2024",
+      "start_date": "2024-06-06",
+      "end_date": "2024-06-07",
+      "title": "データ解析の数理ワークショップ：力学系・トポロジー・機械学習の協奏",
+      "title_lang": "ja",
+      "site_languages": [
+        "en",
+        "ja"
+      ],
+      "url": "https://joint.imi.kyushu-u.ac.jp/post-15005/",
+      "url_label": {
+        "en": "Website",
+        "ja": "ウェブサイト"
+      }
+    },
+    {
+      "id": "hachinohe-function-spaces-2023",
+      "start_date": "2023-08-17",
+      "end_date": "2023-08-18",
+      "title": "八戸関数空間論セミナー 〜Koopman作用素とその応用〜",
+      "title_lang": "ja",
+      "site_languages": [
+        "en",
+        "ja"
+      ],
+      "url": "https://researchmap.jp/1sa014kawa/academic_contribution/43318679/attachment_file.pdf",
+      "url_label": {
+        "en": "Program · PDF",
+        "ja": "プログラム · PDF"
+      }
+    },
+    {
+      "id": "koopman-operators-2022",
+      "start_date": "2022-05-24",
+      "end_date": "2022-05-24",
+      "title": "Koopman作用素の数理ワークショップ",
+      "title_lang": "ja",
+      "site_languages": [
+        "en",
+        "ja"
+      ],
+      "url": "https://joint.imi.kyushu-u.ac.jp/post-4963/",
+      "url_label": {
+        "en": "Website",
+        "ja": "ウェブサイト"
+      }
+    }
+  ]
+}

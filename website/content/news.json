@@ -1,0 +1,124 @@
+[
+  {
+    "id": "wlds2-2026",
+    "date": "2026-11-27",
+    "site_languages": ["en", "ja"],
+    "url": "https://wlds-2-workshop.ishikawa-isao-5s.chatgpt.site/",
+    "photo": {"file": "wlds2-group.webp", "width": 1600, "height": 1200},
+    "en": {
+      "label": "Workshop",
+      "title": "WLDS2 concluded on November 27",
+      "description": "We held the 2nd Workshop on Learning Dynamical System (WLDS2) on November 25–27 at RIKEN AIP in Tokyo and online via Zoom. Thank you to all the speakers and everyone who joined the discussions.",
+      "photo_alt": "WLDS2 participants gathered in front of the blackboard at RIKEN AIP in Tokyo.",
+      "link_label": "WLDS2 workshop website"
+    },
+    "ja": {
+      "label": "研究集会",
+      "title": "WLDS2が無事終了しました",
+      "description": "11月25日から27日まで、理化学研究所AIP（東京）とZoomで2nd Workshop on Learning Dynamical System（WLDS2）を開催しました。ご講演くださった皆さま、ご参加くださった皆さまに御礼申し上げます。",
+      "photo_alt": "理化学研究所AIPの会場で、黒板の前に集まったWLDS2参加者の集合写真。",
+      "link_label": "WLDS2公式サイト"
+    }
+  },
+  {
+    "id": "math-info-kochi-2026",
+    "date": "2026-11-06",
+    "site_languages": ["en", "ja"],
+    "url": "https://sites.google.com/view/math-info-mini-workshop/home/202611",
+    "en": {
+      "label": "Talk",
+      "title": "Koopman作用素の準同型性を用いたロバストな力学系の学習について",
+      "title_lang": "ja",
+      "description": "I gave this talk at 数理・情報系研究集会 @ 高知, held at Kochi City Culture Plaza Cul-Port.",
+      "link_label": "Workshop program (in Japanese)"
+    },
+    "ja": {
+      "label": "講演",
+      "title": "「数理・情報系研究集会 @ 高知」で発表しました",
+      "description": "高知文化プラザかるぽーとで開催された研究集会で、「Koopman作用素の準同型性を用いたロバストな力学系の学習について」と題して講演しました。",
+      "link_label": "数理・情報系研究集会のプログラム"
+    }
+  },
+  {
+    "id": "rims-numerical-analysis-2026",
+    "date": "2026-10-28",
+    "site_languages": ["en", "ja"],
+    "url": "https://rims2026.fpark.tmu.ac.jp/",
+    "en": {
+      "label": "Invited talk",
+      "title": "力学系の局所構造のデータ駆動的な解析",
+      "title_lang": "ja",
+      "description": "I gave an invited talk at the workshop on numerical methods at Kyoto University’s Research Institute for Mathematical Sciences (RIMS).",
+      "link_label": "RIMS workshop program (in Japanese)"
+    },
+    "ja": {
+      "label": "招待講演",
+      "title": "京都大学数理解析研究所で招待講演を行いました",
+      "description": "RIMS共同研究（公開型）「数値計算法の理論・実践・応用の新局面 — 高信頼・省資源を目指して」で、「力学系の局所構造のデータ駆動的な解析」と題して講演しました。",
+      "link_label": "RIMS研究集会のプログラム"
+    }
+  },
+  {
+    "id": "orlicz-morrey-accepted",
+    "date": "2026-08-11",
+    "site_languages": ["en", "ja"],
+    "title_lang": "en",
+    "url": "https://doi.org/10.1002/mana.70241",
+    "en": {
+      "label": "Accepted paper",
+      "title": "Boundedness of Composition Operators in Orlicz–Morrey Spaces",
+      "description": "This paper, co-authored with Masahiro Ikeda and Ryota Kawasumi, has been accepted for publication in Mathematische Nachrichten.",
+      "link_intro": "See ",
+      "link_label": "DOI: 10.1002/mana.70241"
+    },
+    "ja": {
+      "label": "論文採択",
+      "title": "Boundedness of Composition Operators in Orlicz–Morrey Spaces",
+      "description": "Masahiro Ikeda、Ryota Kawasumiとの共著論文が、Mathematische Nachrichtenに採択されました。",
+      "link_intro": "論文はこちら：",
+      "link_label": "DOI: 10.1002/mana.70241"
+    }
+  },
+  {
+    "id": "reinforced-sdmd-accepted",
+    "date": "2026-06-08",
+    "site_languages": ["en", "ja"],
+    "title_lang": "en",
+    "url": "https://doi.org/10.3934/dcdsi.A260201",
+    "en": {
+      "label": "Accepted paper",
+      "title": "Reinforcement-learning-guided data-driven estimation of spectral properties of stochastic Koopman semigroups",
+      "description": "This paper, co-authored with Yuanchao Xu, Jing Liu, Weiping Ding, and Zhongwei Shen, has been accepted for publication in Discrete and Continuous Dynamical Systems - I: Intelligence.",
+      "link_intro": "See ",
+      "link_label": "DOI: 10.3934/dcdsi.A260201"
+    },
+    "ja": {
+      "label": "論文採択",
+      "title": "Reinforcement-learning-guided data-driven estimation of spectral properties of stochastic Koopman semigroups",
+      "description": "Yuanchao Xu、Jing Liu、Weiping Ding、Zhongwei Shenとの共著論文が、Discrete and Continuous Dynamical Systems - I: Intelligenceに採択されました。",
+      "link_intro": "論文はこちら：",
+      "link_label": "DOI: 10.3934/dcdsi.A260201"
+    }
+  },
+  {
+    "id": "dynamical-rigidity-preprint",
+    "date": "2026-04-05",
+    "site_languages": ["en", "ja"],
+    "title_lang": "en",
+    "url": "https://arxiv.org/abs/2604.03965",
+    "en": {
+      "label": "Preprint",
+      "title": "Dynamical rigidity for weighted composition operators on holomorphic function spaces",
+      "description": "A preprint is available on arXiv.",
+      "link_intro": "See ",
+      "link_label": "arXiv: 2604.03965"
+    },
+    "ja": {
+      "label": "プレプリント",
+      "title": "Dynamical rigidity for weighted composition operators on holomorphic function spaces",
+      "description": "プレプリントをarXivに公開しました。",
+      "link_intro": "プレプリントはこちら：",
+      "link_label": "arXiv: 2604.03965"
+    }
+  }
+]

@@ -1,0 +1,296 @@
+{
+  "updated": "2026-11-27",
+  "email": "ishikawa.isao.5s@kyoto-u.ac.jp",
+  "profiles": [
+    {
+      "label": "researchmap",
+      "url": "https://researchmap.jp/1sa014kawa"
+    },
+    {
+      "label": "ORCID",
+      "url": "https://orcid.org/0000-0002-3100-6187"
+    },
+    {
+      "label": "Kyoto University",
+      "label_ja": "京都大学 教育研究活動データベース",
+      "url": "https://kdb.iimc.kyoto-u.ac.jp/profile/en.489558c3cb98012e.html",
+      "url_ja": "https://kdb.iimc.kyoto-u.ac.jp/profile/ja.489558c3cb98012e.html"
+    }
+  ],
+  "en": {
+    "name": "Isao Ishikawa",
+    "alternate_name": "石川 勲",
+    "role": "Program-Specific Associate Professor",
+    "university": "Kyoto University",
+    "school": "Graduate School of Science",
+    "department": "Department of Mathematics",
+    "research_intro": "I study the mathematical foundations of data-driven analysis of dynamical systems and machine learning, with a particular focus on operator theory and function spaces. I also study the construction of p-adic L-functions in number theory.",
+    "themes": [
+      {
+        "id": "koopman",
+        "title": "Data-driven analysis of dynamical systems",
+        "short": "Operator-theoretic foundations of nonlinear dynamics and their approximation from data.",
+        "text": "I study the mathematical foundations of data-driven analysis of nonlinear dynamical systems from an operator-theoretic perspective. My interests include the properties of Koopman and composition operators, the relationship between function spaces and dynamical behavior, and finite-dimensional approximations of these operators.",
+        "papers": [
+          "Ishikawa2024PushForwards",
+          "IshikawaEtAl2025IntrinsicKoopman",
+          "Ishikawa2023CompositionQuasiBanach"
+        ]
+      },
+      {
+        "id": "machine-learning",
+        "title": "Mathematics of machine learning",
+        "short": "Approximation and generalization, viewed through functional analysis and operator theory.",
+        "text": "I work on mathematical problems in machine learning, including the approximation capabilities and generalization properties of neural networks. I study their theoretical properties using perspectives from functional analysis, operator theory, and related areas of mathematics.",
+        "papers": [
+          "IshikawaEtAl2023InvertibleNN",
+          "HashimotoEtAl2024KoopmanGeneralization",
+          "SonodaEtAl2025DeepRidgelet"
+        ]
+      },
+      {
+        "id": "number-theory",
+        "title": "Number theory",
+        "short": "The construction of p-adic L-functions.",
+        "text": "I have also worked in number theory since my student years and continue to study the construction of p-adic L-functions.",
+        "papers": [
+          "Ishikawa2019TripleProduct",
+          "Ishikawa2016Padic"
+        ]
+      }
+    ],
+    "appointments": [
+      [
+        "Apr 2025 — present",
+        "Program-Specific Associate Professor",
+        "Kyoto University · Graduate School of Science"
+      ],
+      [
+        "Apr 2022 — Mar 2025",
+        "Associate Professor",
+        "Ehime University · Center for Data Science"
+      ],
+      [
+        "Apr 2020 — Mar 2022",
+        "Assistant Professor",
+        "Ehime University · Center for Data Science"
+      ],
+      [
+        "Apr 2017 — Mar 2020",
+        "Postdoctoral Researcher",
+        "RIKEN AIP · Mathematical Science Team"
+      ]
+    ],
+    "visiting": [
+      [
+        "May 2025 — present",
+        "Visiting Researcher",
+        "RIKEN · Center for Interdisciplinary Theoretical and Mathematical Sciences (iTHEMS)"
+      ],
+      [
+        "Apr 2025 — present",
+        "Visiting Researcher",
+        "Ehime University · Center for Data Science"
+      ],
+      [
+        "Apr 2020 — present",
+        "Visiting Researcher",
+        "RIKEN · Center for Advanced Intelligence Project (AIP)"
+      ]
+    ],
+    "education": [
+      [
+        "Mar 2017",
+        "Ph.D. in Science",
+        "Kyoto University · Graduate School of Science, Mathematics"
+      ],
+      [
+        "Mar 2014",
+        "Master of Science",
+        "Kyoto University · Graduate School of Science, Mathematics"
+      ],
+      [
+        "Mar 2012",
+        "Bachelor of Science",
+        "Tokyo Institute of Technology · Faculty of Science, Mathematics"
+      ]
+    ],
+    "awards": [
+      [
+        "Jun 2025",
+        "The 21st Young Researcher Outstanding Presentation Award",
+        "Japan Society for Industrial and Applied Mathematics (JSIAM)"
+      ],
+      [
+        "2019",
+        "RIKEN Sakuramai Award (Research Encouragement Award)",
+        "RIKEN"
+      ]
+    ]
+  },
+  "ja": {
+    "name": "石川 勲",
+    "name_reading": [
+      [
+        "いし",
+        "かわ"
+      ],
+      [
+        "いさお"
+      ]
+    ],
+    "alternate_name": "Isao Ishikawa",
+    "role": "特定准教授",
+    "university": "京都大学",
+    "school": "大学院理学研究科",
+    "department": "数学教室",
+    "research_intro": "作用素論と関数空間の理論を軸に、力学系のデータ解析と機械学習の数学的基礎を研究しています。数論では、p 進 L 関数の構成にも取り組んでいます。",
+    "themes": [
+      {
+        "id": "koopman",
+        "title": "力学系のデータ駆動解析",
+        "short": "非線形力学系を作用素の立場から捉え、データに基づく解析の数学的基礎を探る。",
+        "text": "非線形力学系を作用素の立場から捉え、データに基づく解析の数学的基礎を研究しています。特に、Koopman作用素や合成作用素の性質、関数空間の選択と力学系の性質との関係、作用素の有限次元近似に関心があります。",
+        "papers": [
+          "Ishikawa2024PushForwards",
+          "IshikawaEtAl2025IntrinsicKoopman",
+          "Ishikawa2023CompositionQuasiBanach"
+        ]
+      },
+      {
+        "id": "machine-learning",
+        "title": "機械学習の数学",
+        "short": "関数解析や作用素論を通じて、ニューラルネットワークの近似能力と汎化を理解する。",
+        "text": "機械学習に現れる数学的問題に取り組んでいます。ニューラルネットワークの近似能力や汎化などを対象に、関数解析や作用素論をはじめとする数学的な視点から、その理論的性質を研究しています。",
+        "papers": [
+          "IshikawaEtAl2023InvertibleNN",
+          "HashimotoEtAl2024KoopmanGeneralization",
+          "SonodaEtAl2025DeepRidgelet"
+        ]
+      },
+      {
+        "id": "number-theory",
+        "title": "数論",
+        "short": "p 進 L 関数の構成。",
+        "text": "学生時代から数論の研究にも取り組んでおり、現在も p 進 L 関数の構成に関心を持っています。",
+        "papers": [
+          "Ishikawa2019TripleProduct",
+          "Ishikawa2016Padic"
+        ]
+      }
+    ],
+    "appointments": [
+      [
+        "2025年4月 — 現在",
+        "特定准教授",
+        "京都大学 大学院理学研究科"
+      ],
+      [
+        "2022年4月 — 2025年3月",
+        "准教授",
+        "愛媛大学 データサイエンスセンター"
+      ],
+      [
+        "2020年4月 — 2022年3月",
+        "特定助教",
+        "愛媛大学 データサイエンスセンター"
+      ],
+      [
+        "2017年4月 — 2020年3月",
+        "特別研究員",
+        "理化学研究所 革新知能統合センター 数理科学チーム"
+      ]
+    ],
+    "visiting": [
+      [
+        "2025年5月 — 現在",
+        "客員研究員",
+        "理化学研究所 数理創造研究センター（iTHEMS）"
+      ],
+      [
+        "2025年4月 — 現在",
+        "客員研究員",
+        "愛媛大学 データサイエンスセンター"
+      ],
+      [
+        "2020年4月 — 現在",
+        "客員研究員",
+        "理化学研究所 革新知能統合センター（AIP）"
+      ]
+    ],
+    "education": [
+      [
+        "2017年3月",
+        "博士（理学）",
+        "京都大学 大学院理学研究科 数学・数理解析専攻"
+      ],
+      [
+        "2014年3月",
+        "修士（理学）",
+        "京都大学 大学院理学研究科 数学・数理解析専攻"
+      ],
+      [
+        "2012年3月",
+        "学士（理学）",
+        "東京工業大学 理学部 数学科"
+      ]
+    ],
+    "awards": [
+      [
+        "2025年6月",
+        "第21回若手優秀講演賞",
+        "日本応用数理学会"
+      ],
+      [
+        "2019年",
+        "理化学研究所桜舞賞（研究奨励賞）",
+        "理化学研究所"
+      ]
+    ]
+  },
+  "paper_notes": {
+    "Ishikawa2024PushForwards": {
+      "en": "A functional-analytic framework for approximating push-forwards from finitely many samples, with error estimates and applications to the reconstruction of vector fields.",
+      "ja": "有限個のサンプルから押し出し作用素を近似する関数解析的な枠組みを構築し、誤差評価とベクトル場の復元への応用を扱っています。",
+      "source": "https://arxiv.org/abs/2404.10769"
+    },
+    "IshikawaEtAl2023InvertibleNN": {
+      "en": "A framework based on differential geometry establishes universal approximation properties for coupling-flow invertible networks and neural ordinary differential equations.",
+      "ja": "微分幾何学に基づく枠組みにより、カップリングフロー型の可逆ニューラルネットワークとニューラル常微分方程式の普遍近似性を示しています。",
+      "source": "https://jmlr.org/papers/v24/22-0384.html"
+    }
+  },
+  "resources": [
+    {
+      "id": "nuclear-norm-matrix-completion",
+      "date": "2026-07",
+      "language": "日本語",
+      "url": "https://researchmap.jp/1sa014kawa/misc/54433132/attachment_file.pdf",
+      "site_languages": [
+        "en",
+        "ja"
+      ],
+      "en": {
+        "title": "核ノルム最小化と行列補完",
+        "title_lang": "ja",
+        "description": "Lecture notes in PDF format.",
+        "language_label": "Japanese"
+      },
+      "ja": {
+        "title": "核ノルム最小化と行列補完",
+        "description": "講義資料。PDFでご覧いただけます。"
+      },
+      "category": "lecture-notes"
+    },
+    {
+      "id": "asai-epsilon-notes",
+      "paper_id": "Ishikawa2019AsaiEpsilonNotes",
+      "date": "2019-01",
+      "site_languages": [
+        "en",
+        "ja"
+      ],
+      "category": "expository"
+    }
+  ]
+}
