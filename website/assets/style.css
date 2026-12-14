@@ -60,16 +60,6 @@ main { min-height: 60vh; }
 h2 { font: 500 30px/1.4 var(--sans); margin: 0; }
 h3 { font-weight: 500; }
 .news-list { list-style: none; margin: 0; padding: 0; }
-.news-section { padding-bottom: 24px; }
-.news-section .section-heading { margin-bottom: 14px; }
-.news-section .text-link { white-space: nowrap; gap: 6px; }
-.news-section li + li { border-top: 1px solid var(--line); }
-.headline { display: grid; grid-template-columns: 100px 94px minmax(0, 1fr) auto; gap: 16px; align-items: center; min-height: 61px; padding: 12px 0; color: var(--text); text-decoration: none; }
-.headline .news-meta { display: contents; font-size: 13px; }
-.headline h3 { grid-column: 3; margin: 0; font: 500 17px/1.6 var(--sans); color: var(--accent); overflow-wrap: anywhere; }
-.headline img { width: 72px; height: 54px; object-fit: contain; }
-.headline:hover, .headline:focus-visible { text-decoration: none; }
-.headline:hover h3, .headline:focus-visible h3 { text-decoration: underline; }
 .news-archive .news-item:target { position: relative; }
 .news-archive .news-item:target::before { content: ""; position: absolute; inset: 20px auto 20px -12px; width: 2px; background: var(--accent); }
 .news-archive .news-item:first-child:target::before { top: 0; }
@@ -85,6 +75,20 @@ h3 { font-weight: 500; }
 .news-content p { margin: 8px 0 0; font-size: 14px; color: var(--muted); }
 .news-photo { display: block; width: min(100%, 38rem); margin: 12px 0; }
 .news-photo img { display: block; width: 100%; height: auto; }
+/* Keep the full text on Home, with less space between entries than in the archive. */
+.news-section { padding: 24px 0 28px; }
+.news-section .section-heading { margin-bottom: 16px; }
+.news-section .text-link { white-space: nowrap; gap: 6px; }
+.news-section .news-item:not(:first-child) { padding-top: 13px; }
+.news-section .news-item:not(:last-child) { padding-bottom: 13px; }
+.news-section .news-meta { padding-top: 2px; }
+.news-section .news-content h3 { font-size: 16px; line-height: 1.5; }
+.news-section .news-content p { margin-top: 4px; font-size: 13px; line-height: 1.65; }
+.news-section .news-photo { width: min(100%, 8rem); margin: 8px 0; }
+@media (min-width: 761px) {
+  .news-section .news-content:has(.news-photo) { display: grid; grid-template-columns: minmax(0, 1fr) 8rem; column-gap: 20px; align-content: start; }
+  .news-section .news-photo { grid-area: 1 / 2 / 4 / 3; align-self: start; margin: 0; }
+}
 .theme-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 30px; }
 .theme-link { display: grid; grid-template-columns: 22px minmax(0, 1fr) 16px; gap: 10px; padding: 15px 0 24px; color: var(--text); text-decoration: none; align-items: baseline; }
 .theme-number { font-size: 11px; color: var(--muted); font-variant-numeric: tabular-nums; }
@@ -188,6 +192,9 @@ html[lang="ja"] .timeline-row { grid-template-columns: 175px minmax(0, 1fr); }
   .news-item { grid-template-columns: minmax(0, 1fr); gap: 8px; }
   .news-meta { flex-direction: row; flex-wrap: wrap; gap: 6px 16px; padding-top: 0; }
   .news-content h3 { font-size: 18px; }
+  .news-section { padding: 20px 0 22px; }
+  .news-section .section-heading { margin-bottom: 12px; }
+  .news-section .news-item { gap: 4px; }
   .theme-link { gap: 8px; }
   .theme-link h3 { font-size: 23px; }
   .publication h3 { font-size: 19px; }
@@ -204,14 +211,6 @@ html[lang="ja"] .timeline-row { grid-template-columns: 175px minmax(0, 1fr); }
   .toolbar { padding: 16px; grid-template-columns: minmax(0,1fr) 93px; gap: 12px; }
   .site-footer { flex-direction: column; gap: 10px; }
   .contact-email { font-size: 21px; }
-}
-@media (max-width: 760px) {
-  .news-section { padding-bottom: 17px; }
-  .news-section .section-heading { margin-bottom: 5px; }
-  .headline { grid-template-columns: minmax(0, 1fr) auto; gap: 3px 12px; padding: 13px 0; }
-  .headline .news-meta { display: flex; flex-direction: row; gap: 14px; padding: 0; font-size: 12px; }
-  .headline h3 { grid-column: 1; font-size: 16px; }
-  .headline img { grid-area: 1 / 2 / 3 / 3; width: 60px; height: 45px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 @media print {

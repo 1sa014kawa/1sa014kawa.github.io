@@ -23,16 +23,15 @@
 
   function followNewsLink() {
     const hash = location.hash;
-    // Links shared before the archive existed pointed to the home page.
-    if (home && hash.startsWith('#news-') && hash !== '#news-heading') {
+    const target = document.getElementById(hash.slice(1));
+    // Older home links follow an article once it leaves the latest three.
+    if (home && hash.startsWith('#news-') && !target) {
       location.replace('news.html' + location.search + hash);
       return;
     }
-    if (archive) {
-      const fragment = archive.contains(document.getElementById(hash.slice(1))) ? hash : '';
-      for (const link of document.querySelectorAll('[data-language-link]')) {
-        link.href = link.dataset.baseHref + fragment;
-      }
+    const fragment = (archive || home).contains(target) ? hash : '';
+    for (const link of document.querySelectorAll('[data-language-link]')) {
+      link.href = link.dataset.baseHref + fragment;
     }
   }
   followNewsLink();

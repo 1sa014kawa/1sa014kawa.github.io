@@ -179,7 +179,7 @@ def news_items(lang):
                   key=lambda item: item['date'], reverse=True)
 
 
-def news_row(item, lang, *, compact=False):
+def news_row(item, lang):
     content = item[lang]
     anchor = 'news-' + ESC(item['id'])
     date = item['date']
@@ -194,14 +194,9 @@ def news_row(item, lang, *, compact=False):
         if not (ROOT / 'assets' / filename).is_file():
             raise FileNotFoundError(f'Missing news photo: {filename}')
         src = tr(lang, 'assets/', '../assets/') + quote(filename)
-        alt = '' if compact else content['photo_alt']
-        photo = (f'<img src="{ESC(src)}" width="{int(image["width"])}" height="{int(image["height"])}" '
-                 f'alt="{ESC(alt)}" loading="lazy">')
-        if not compact:
-            photo = f'<a class="news-photo" href="{ESC(src)}">{photo}</a>'
-    if compact:
-        return (f'<li id="{anchor}"><a class="headline" href="news.html#{anchor}">'
-                f'{meta}{title}{photo}</a></li>')
+        photo = (f'<a class="news-photo" href="{ESC(src)}"><img src="{ESC(src)}" '
+                 f'width="{int(image["width"])}" height="{int(image["height"])}" '
+                 f'alt="{ESC(content["photo_alt"])}" loading="lazy"></a>')
 
     description = f'<p>{ESC(content["description"])}</p>' if content.get('description') else ''
     url = content.get('url', item.get('url'))
@@ -217,7 +212,7 @@ def news(lang):
     items = news_items(lang)[:3]
     if not items:
         return ''
-    rows = ''.join(news_row(item, lang, compact=True) for item in items)
+    rows = ''.join(news_row(item, lang) for item in items)
     return (f'<section class="section news-section" id="news" aria-labelledby="news-heading">'
             f'<div class="section-heading"><h2 id="news-heading">{tr(lang, "News", "お知らせ")}</h2>'
             f'<a class="text-link" href="news.html">{tr(lang, "All news", "お知らせ一覧")} '

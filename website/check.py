@@ -15,7 +15,7 @@ class Page(HTMLParser):
         self.ids = set()
         self.links = []
         self.news_ids = []
-        self.headlines = []
+        self.has_news_link = False
         self.lang = None
         self.feed(path.read_text(encoding='utf-8'))
         self.close()
@@ -28,8 +28,8 @@ class Page(HTMLParser):
             self.ids.add(attrs['id'])
         if tag == 'li' and 'data-news' in attrs:
             self.news_ids.append(attrs.get('id'))
-        if tag == 'a' and 'headline' in attrs.get('class', '').split():
-            self.headlines.append(attrs.get('href'))
+        if tag == 'a' and attrs.get('href') == 'news.html':
+            self.has_news_link = True
         for key in ('href', 'src', 'data-base-href'):
             if attrs.get(key):
                 self.links.append(attrs[key])
@@ -52,9 +52,11 @@ def main():
             errors.append(f'{archive}: duplicate IDs in content/news.json')
         if archive in pages and pages[archive].news_ids != expected:
             errors.append(f'{archive}: news entries or order differ from content/news.json')
-        latest = [f'news.html#{key}' for key in expected[:3]]
-        if home in pages and pages[home].headlines != latest:
-            errors.append(f'{home}: expected the latest news links {latest}')
+        if home in pages:
+            if pages[home].news_ids != expected[:3]:
+                errors.append(f'{home}: expected the latest news entries {expected[:3]}')
+            if expected and not pages[home].has_news_link:
+                errors.append(f'{home}: missing link to news.html')
     for path, page in pages.items():
         for link in page.links:
             url = urlsplit(urljoin(ORIGIN + path, link))
