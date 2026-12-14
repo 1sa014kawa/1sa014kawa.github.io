@@ -1,11 +1,12 @@
 """Check the generated bilingual pages and local links before deployment."""
+import json
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parent / 'dist'
 ORIGIN = 'https://1sa014kawa.github.io/'
-PAGES = ('index', 'about', 'research', 'publications', 'talks', 'service', 'resources')
+PAGES = ('index', 'news', 'about', 'research', 'publications', 'talks', 'service', 'resources')
 
 
 class Page(HTMLParser):
@@ -13,6 +14,8 @@ class Page(HTMLParser):
         super().__init__()
         self.ids = set()
         self.links = []
+        self.news_ids = []
+        self.headlines = []
         self.lang = None
         self.feed(path.read_text(encoding='utf-8'))
         self.close()
@@ -23,6 +26,10 @@ class Page(HTMLParser):
             self.lang = attrs.get('lang')
         if attrs.get('id'):
             self.ids.add(attrs['id'])
+        if tag == 'li' and 'data-news' in attrs:
+            self.news_ids.append(attrs.get('id'))
+        if tag == 'a' and 'headline' in attrs.get('class', '').split():
+            self.headlines.append(attrs.get('href'))
         for key in ('href', 'src', 'data-base-href'):
             if attrs.get(key):
                 self.links.append(attrs[key])
@@ -30,12 +37,24 @@ class Page(HTMLParser):
 
 def main():
     errors = []
+    news = json.loads((ROOT.parent / 'content/news.json').read_text(encoding='utf-8'))
+    news.sort(key=lambda item: item['date'], reverse=True)
     pages = {p.relative_to(ROOT).as_posix(): Page(p) for p in ROOT.rglob('*.html')}
     for lang, prefix in [('en', ''), ('ja', 'ja/')]:
         for name in PAGES:
             path = f'{prefix}{name}.html'
             if path not in pages or pages[path].lang != lang:
                 errors.append(f'{path}: missing page or incorrect language')
+        expected = [f'news-{item["id"]}' for item in news
+                    if lang in item and lang in item.get('site_languages', ('en', 'ja'))]
+        archive, home = f'{prefix}news.html', f'{prefix}index.html'
+        if len(expected) != len(set(expected)):
+            errors.append(f'{archive}: duplicate IDs in content/news.json')
+        if archive in pages and pages[archive].news_ids != expected:
+            errors.append(f'{archive}: news entries or order differ from content/news.json')
+        latest = [f'news.html#{key}' for key in expected[:3]]
+        if home in pages and pages[home].headlines != latest:
+            errors.append(f'{home}: expected the latest news links {latest}')
     for path, page in pages.items():
         for link in page.links:
             url = urlsplit(urljoin(ORIGIN + path, link))

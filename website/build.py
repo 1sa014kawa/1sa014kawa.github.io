@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Build the bilingual website using the Python standard library only."""
+from itertools import groupby
 from pathlib import Path
 import html
 import json
@@ -15,11 +16,11 @@ SERVICE = json.loads((ROOT / 'content/service.json').read_text())
 NEWS = json.loads((ROOT / 'content/news.json').read_text())
 PDF_MIRRORS = json.loads((ROOT / 'content/pdf-mirrors.json').read_text())
 ESC = html.escape
-PAGES = ['index', 'research', 'publications', 'about', 'talks', 'resources', 'service']
+PAGES = ['index', 'research', 'publications', 'about', 'talks', 'resources', 'service', 'news']
 NAV_PAGES = ['index', 'about', 'research', 'publications', 'talks', 'service', 'resources']
 LABELS = {
-    'en': ['Home', 'Research', 'Articles', 'About', 'Talks', 'Resources', 'Service'],
-    'ja': ['ホーム', '研究紹介', '論文', '経歴', '講演', 'その他資料', '学術活動'],
+    'en': ['Home', 'Research', 'Articles', 'About', 'Talks', 'Resources', 'Service', 'All news'],
+    'ja': ['ホーム', '研究紹介', '論文', '経歴', '講演', 'その他資料', '学術活動', 'お知らせ一覧'],
 }
 CATEGORIES = [('article', 'journal', 'Journal articles', '学術誌論文'),
               ('inproceedings', 'conference', 'Conference papers', '国際会議論文'),
@@ -173,36 +174,74 @@ def index_nav(lang, items):
     return f'<aside class="page-index"><nav aria-label="{tr(lang, "On this page", "このページの内容")}">{links}</nav></aside>'
 
 
+def news_items(lang):
+    return sorted((item for item in NEWS if visible(item, lang) and lang in item),
+                  key=lambda item: item['date'], reverse=True)
+
+
+def news_row(item, lang, *, compact=False):
+    content = item[lang]
+    anchor = 'news-' + ESC(item['id'])
+    date = item['date']
+    shown = date.replace('-', '.') if lang == 'ja' else date
+    label = f'<span class="news-label">{ESC(content["label"])}</span>' if content.get('label') else ''
+    meta = f'<div class="news-meta"><time datetime="{ESC(date)}">{ESC(shown)}</time>{label}</div>'
+    title_lang = content.get('title_lang', item.get('title_lang', lang))
+    title = f'<h3 lang="{ESC(title_lang)}">{ESC(content["title"])}</h3>'
+    photo = ''
+    if image := item.get('photo'):
+        filename = image['file']
+        if not (ROOT / 'assets' / filename).is_file():
+            raise FileNotFoundError(f'Missing news photo: {filename}')
+        src = tr(lang, 'assets/', '../assets/') + quote(filename)
+        alt = '' if compact else content['photo_alt']
+        photo = (f'<img src="{ESC(src)}" width="{int(image["width"])}" height="{int(image["height"])}" '
+                 f'alt="{ESC(alt)}" loading="lazy">')
+        if not compact:
+            photo = f'<a class="news-photo" href="{ESC(src)}">{photo}</a>'
+    if compact:
+        return (f'<li id="{anchor}"><a class="headline" href="news.html#{anchor}">'
+                f'{meta}{title}{photo}</a></li>')
+
+    description = f'<p>{ESC(content["description"])}</p>' if content.get('description') else ''
+    url = content.get('url', item.get('url'))
+    links = ''
+    if url:
+        link = document_link(url, content.get('link_label', url), lang, content['title'])
+        links = f'<p class="news-links">{ESC(content.get("link_intro", ""))}{link}</p>'
+    return (f'<li class="news-item" id="{anchor}" data-news tabindex="-1">{meta}'
+            f'<div class="news-content">{title}{description}{photo}{links}</div></li>')
+
+
 def news(lang):
-    items = sorted((item for item in NEWS if visible(item, lang) and lang in item),
-                   key=lambda item: item['date'], reverse=True)
+    items = news_items(lang)[:3]
     if not items:
         return ''
-    rows = ''
-    for item in items:
-        content = item[lang]
-        date = item['date']
-        shown = date.replace('-', '.') if lang == 'ja' else date
-        label = f'<span class="news-label">{ESC(content["label"])}</span>' if content.get('label') else ''
-        title = ESC(content['title'])
-        url = content.get('url', item.get('url'))
-        links = ''
-        if url:
-            link = document_link(url, content.get('link_label', url), lang, content['title'])
-            links = f'<p class="news-links">{ESC(content.get("link_intro", ""))}{link}</p>'
-        title_lang = content.get('title_lang', item.get('title_lang', lang))
-        description = f'<p>{ESC(content["description"])}</p>' if content.get('description') else ''
-        photo = ''
-        if image := item.get('photo'):
-            filename = image['file']
-            if not (ROOT / 'assets' / filename).is_file():
-                raise FileNotFoundError(f'Missing news photo: {filename}')
-            src = tr(lang, 'assets/', '../assets/') + quote(filename)
-            photo = (f'<a class="news-photo" href="{ESC(src)}"><img src="{ESC(src)}" '
-                     f'width="{int(image["width"])}" height="{int(image["height"])}" '
-                     f'alt="{ESC(content["photo_alt"])}" loading="lazy"></a>')
-        rows += f'<li class="news-item" id="news-{ESC(item["id"])}" data-news><div class="news-meta"><time datetime="{ESC(date)}">{ESC(shown)}</time>{label}</div><div class="news-content"><h3 lang="{ESC(title_lang)}">{title}</h3>{description}{photo}{links}</div></li>'
-    return f'<section class="section news-section" id="news" aria-labelledby="news-heading"><div class="section-heading"><h2 id="news-heading">{tr(lang, "News", "お知らせ")}</h2></div><ol class="news-list">{rows}</ol></section>'
+    rows = ''.join(news_row(item, lang, compact=True) for item in items)
+    return (f'<section class="section news-section" id="news" aria-labelledby="news-heading">'
+            f'<div class="section-heading"><h2 id="news-heading">{tr(lang, "News", "お知らせ")}</h2>'
+            f'<a class="text-link" href="news.html">{tr(lang, "All news", "お知らせ一覧")} '
+            f'<span aria-hidden="true">→</span></a></div><ol class="news-list">{rows}</ol></section>')
+
+
+def news_archive(lang):
+    years = []
+    sections = []
+    for year, entries in groupby(news_items(lang), key=lambda item: item['date'][:4]):
+        label = tr(lang, year, year + '年')
+        key = f'year-{year}'
+        years.append((key, label))
+        rows = [news_row(item, lang) for item in entries]
+        sections.append(f'<section class="content-section" id="{key}">'
+                        f'<h2>{ESC(label)} <span class="count">{len(rows):02}</span></h2>'
+                        f'<ol class="news-list">{"".join(rows)}</ol></section>')
+    body = ''.join(sections)
+    if len(years) > 1:
+        body = f'<div class="page-grid">{index_nav(lang, years)}<div>{body}</div></div>'
+    elif not years:
+        body = f'<p>{tr(lang, "There is no news yet.", "現在、お知らせはありません。")}</p>'
+    title = LABELS[lang][PAGES.index('news')]
+    return f'<div class="news-archive">{heading(lang, title)}{body}</div>'
 
 
 def home(lang):
@@ -390,7 +429,7 @@ def resources(lang):
 def render(lang, page):
     prefix = '../' if lang == 'ja' else ''
     title = f'{LABELS[lang][PAGES.index(page)]} — {PROFILE[lang]["name"]}' if page != 'index' else f'{PROFILE[lang]["name"]} | {PROFILE[lang]["university"]}'
-    content = {'index': home, 'research': research, 'publications': publications, 'about': about, 'talks': talks, 'resources': resources, 'service': service}[page](lang)
+    content = {'index': home, 'news': news_archive, 'research': research, 'publications': publications, 'about': about, 'talks': talks, 'resources': resources, 'service': service}[page](lang)
     en = f'{prefix}{page}.html'
     ja = f'{"" if lang == "ja" else "ja/"}{page}.html'
     return f'''<!doctype html>

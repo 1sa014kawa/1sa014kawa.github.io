@@ -60,6 +60,20 @@ main { min-height: 60vh; }
 h2 { font: 500 30px/1.4 var(--sans); margin: 0; }
 h3 { font-weight: 500; }
 .news-list { list-style: none; margin: 0; padding: 0; }
+.news-section { padding-bottom: 24px; }
+.news-section .section-heading { margin-bottom: 14px; }
+.news-section .text-link { white-space: nowrap; gap: 6px; }
+.news-section li + li { border-top: 1px solid var(--line); }
+.headline { display: grid; grid-template-columns: 100px 94px minmax(0, 1fr) auto; gap: 16px; align-items: center; min-height: 61px; padding: 12px 0; color: var(--text); text-decoration: none; }
+.headline .news-meta { display: contents; font-size: 13px; }
+.headline h3 { grid-column: 3; margin: 0; font: 500 17px/1.6 var(--sans); color: var(--accent); overflow-wrap: anywhere; }
+.headline img { width: 72px; height: 54px; object-fit: contain; }
+.headline:hover, .headline:focus-visible { text-decoration: none; }
+.headline:hover h3, .headline:focus-visible h3 { text-decoration: underline; }
+.news-archive .news-item:target { position: relative; }
+.news-archive .news-item:target::before { content: ""; position: absolute; inset: 20px auto 20px -12px; width: 2px; background: var(--accent); }
+.news-archive .news-item:first-child:target::before { top: 0; }
+.news-archive .news-item:last-child:target::before { bottom: 0; }
 .news-item { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 24px; padding: 20px 0; border-bottom: 1px solid var(--line); }
 .news-item:first-child { padding-top: 0; }
 .news-item:last-child { border-bottom: none; padding-bottom: 0; }
@@ -190,6 +204,14 @@ html[lang="ja"] .timeline-row { grid-template-columns: 175px minmax(0, 1fr); }
   .toolbar { padding: 16px; grid-template-columns: minmax(0,1fr) 93px; gap: 12px; }
   .site-footer { flex-direction: column; gap: 10px; }
   .contact-email { font-size: 21px; }
+}
+@media (max-width: 760px) {
+  .news-section { padding-bottom: 17px; }
+  .news-section .section-heading { margin-bottom: 5px; }
+  .headline { grid-template-columns: minmax(0, 1fr) auto; gap: 3px 12px; padding: 13px 0; }
+  .headline .news-meta { display: flex; flex-direction: row; gap: 14px; padding: 0; font-size: 12px; }
+  .headline h3 { grid-column: 1; font-size: 16px; }
+  .headline img { grid-area: 1 / 2 / 3 / 3; width: 60px; height: 45px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 @media print {

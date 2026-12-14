@@ -17,6 +17,29 @@
 })();
 
 (() => {
+  const home = document.getElementById('news');
+  const archive = document.querySelector('.news-archive');
+  if (!home && !archive) return;
+
+  function followNewsLink() {
+    const hash = location.hash;
+    // Links shared before the archive existed pointed to the home page.
+    if (home && hash.startsWith('#news-') && hash !== '#news-heading') {
+      location.replace('news.html' + location.search + hash);
+      return;
+    }
+    if (archive) {
+      const fragment = archive.contains(document.getElementById(hash.slice(1))) ? hash : '';
+      for (const link of document.querySelectorAll('[data-language-link]')) {
+        link.href = link.dataset.baseHref + fragment;
+      }
+    }
+  }
+  followNewsLink();
+  window.addEventListener('hashchange', followNewsLink);
+})();
+
+(() => {
   const input = document.querySelector('#publication-search');
   const year = document.querySelector('#publication-year');
   if (!input || !year) return;
