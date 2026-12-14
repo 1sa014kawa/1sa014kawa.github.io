@@ -10,7 +10,9 @@ if (programOverview) {
     link.textContent = label;
     return link;
   };
-  const abstractButton = entry => {
+  // WLDS1 has titles only. Link to the full schedule when there is no abstract.
+  const talkControl = entry => {
+    if (!entry.querySelector('details')) return programLink(entry, '');
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'glance-link glance-abstract-open';
@@ -69,15 +71,16 @@ if (programOverview) {
       const name = row.insertCell();
       const speaker = entry.querySelector('.talk-name');
       if (speaker) {
-        const speakerButton = abstractButton(entry);
-        speakerButton.classList.add('glance-speaker');
-        speakerButton.textContent = speaker.textContent;
+        const speakerControl = talkControl(entry);
+        speakerControl.classList.add('glance-speaker');
+        speakerControl.textContent = speaker.textContent;
         const speakerLine = document.createElement('div');
         speakerLine.className = 'glance-speaker-line';
-        speakerLine.append(speakerButton);
-        const mode = entry.querySelector('.speaker-mode');
-        if (mode) speakerLine.append(mode.cloneNode(true));
-        const title = abstractButton(entry);
+        speakerLine.append(speakerControl);
+        for (const badge of entry.querySelectorAll('.speaker-mode, .speaker-status')) {
+          speakerLine.append(badge.cloneNode(true));
+        }
+        const title = talkControl(entry);
         title.classList.add('glance-talk-title');
         title.append(...entry.querySelector('.talk-title').cloneNode(true).childNodes);
         name.append(speakerLine, title);
@@ -95,7 +98,7 @@ if (programOverview) {
   const opener = programOverview.querySelector('.glance-open');
   const overviewScroll = dialog.querySelector('.glance-scroll');
   const abstractDialog = programOverview.querySelector('.glance-abstract-dialog');
-  const abstractScroll = abstractDialog.querySelector('.glance-abstract-scroll');
+  const abstractScroll = abstractDialog?.querySelector('.glance-abstract-scroll');
   let abstractTrigger;
   let overviewPosition;
 
@@ -119,8 +122,8 @@ if (programOverview) {
     abstractDialog.showModal();
     abstractScroll.scrollTo({ top: 0, left: 0, behavior: 'instant' });
   };
-  abstractDialog.querySelector('.glance-close').addEventListener('click', () => abstractDialog.close());
-  abstractDialog.addEventListener('close', () => {
+  abstractDialog?.querySelector('.glance-close').addEventListener('click', () => abstractDialog.close());
+  abstractDialog?.addEventListener('close', () => {
     if (!dialog.open) return;
     // Keep both axes of the three-column overview in place when returning to it.
     abstractTrigger?.focus({ preventScroll: true });
@@ -129,7 +132,7 @@ if (programOverview) {
 
   const unlockPage = () => document.documentElement.classList.remove('program-overview-open');
   const closeOverview = () => {
-    if (abstractDialog.open) abstractDialog.close();
+    if (abstractDialog?.open) abstractDialog.close();
     dialog.close();
     unlockPage();
   };
@@ -158,7 +161,7 @@ if (programOverview) {
     });
   };
   closeOnBackdrop(dialog, closeOverview);
-  closeOnBackdrop(abstractDialog, () => abstractDialog.close());
+  if (abstractDialog) closeOnBackdrop(abstractDialog, () => abstractDialog.close());
   dialog.addEventListener('click', event => {
     const button = event.target.closest('.glance-abstract-open');
     if (button) {

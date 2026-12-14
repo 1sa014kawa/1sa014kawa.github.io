@@ -43,7 +43,7 @@
         "en",
         "ja"
       ],
-      "url": "https://sites.google.com/kyoto-u.ac.jp/wlds2026/home",
+      "url": "/wlds1/",
       "url_label": {
         "en": "Website",
         "ja": "ウェブサイト"
@@ -92,8 +92,8 @@
         "en",
         "ja"
       ],
-      "url": "https://sites.google.com/kyoto-u.ac.jp/p-adic-data-analysis/jp",
-      "url_en": "https://sites.google.com/kyoto-u.ac.jp/p-adic-data-analysis/en",
+      "url": "/p-adic-data-analysis/",
+      "url_ja": "/p-adic-data-analysis/ja/",
       "url_label": {
         "en": "Website",
         "ja": "ウェブサイト"

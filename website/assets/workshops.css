@@ -1,0 +1,62 @@
+/* Additions to the WLDS2 layout for the Kyoto events. */
+.wordmark, .lang-link { white-space: nowrap; }
+.eyebrow { text-wrap: balance; }
+.study:lang(ja) .eyebrow { word-break: keep-all; }
+.slot, .lang-link, .organizer-grid a { color: var(--blue); font-size: .9375rem; }
+.slot { display: inline-block; margin-top: 10px; text-underline-offset: 3px; }
+.slot:hover, .lang-link:hover, .organizer-grid a:hover { text-decoration-thickness: 2px; }
+.organizer-grid a { overflow-wrap: anywhere; }
+.organizer-grid p + a { display: inline-block; margin-top: 8px; }
+.schedule-row { overflow-wrap: anywhere; }
+.schedule-row:target { background: #e4edff; }
+.slides { margin: 12px 0 0; }
+.glance-table .speaker-status { padding: 1px 6px; font-size: .8125rem; }
+.glance-table .glance-link { cursor: pointer; }
+.study .header-inner { display: grid; grid-template-columns: auto 1fr auto; }
+.study .site-header nav { justify-content: flex-end; gap: 6px 22px; }
+.study .lang-link { border-left: 1px solid #bfc7d4; padding-left: 22px; font-weight: 550; }
+.study h1 { font-size: clamp(2.5rem, 5.9vw, 4.8rem); text-wrap: balance; }
+.study:lang(ja) h1 { font-size: clamp(2rem, 8vw, 5.3rem); line-height: 1.3; }
+.study .hero-art { margin: 36px auto 0; }
+.study .hero-bottom { flex-flow: row wrap; gap: 12px 30px; margin-top: 28px; }
+.study .role { color: var(--blue); font-weight: 550; margin: 0 0 6px; }
+.study .speaker-grid h3, .study .schedule-row h4 { margin: 0; font-size: 1.125rem; line-height: 1.5; font-weight: 600; }
+.study .talk-affiliation { margin: 4px 0; }
+.topics { margin: 14px 0 0; padding-left: 1.25em; max-width: 80ch; }
+.topics li { padding-left: .25em; margin-top: 4px; }
+.topics li::marker { color: var(--blue); font-size: .9em; }
+.study .materials li { border-top: 1px solid var(--line); padding-top: 20px; }
+.study .materials .text-link { margin-top: 16px; }
+.study .venue { border-top: 1px solid var(--line); }
+.study-committee { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 940px) {
+  .glance-days { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .study .header-inner { grid-template-columns: 1fr auto; gap: 8px; align-items: center; }
+  .study .lang-link { grid-column: 2; grid-row: 1; padding: 0; border: none; }
+  .study .site-header nav { grid-column: 1 / -1; justify-content: flex-start; }
+  .study .wordmark { justify-self: start; }
+}
+@media (max-width: 800px) {
+  .study .speaker-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .study h1 { font-size: clamp(2.45rem, 6.5vw, 3rem); }
+}
+@media (max-width: 600px) {
+  .glance-table thead th:first-child { width: 95px; }
+  .glance-table .glance-speaker { overflow-wrap: anywhere; }
+  .glance-dialog-header h2 { text-wrap: balance; }
+  .study .site-header nav { gap: 4px 16px; }
+  .study .hero-art { margin-top: 24px; }
+  .study .hero-bottom { margin-top: 22px; gap: 12px 22px; }
+  .study .hero-bottom a { font-size: .9375rem; }
+  .study .speaker-grid, .study-committee { grid-template-columns: 1fr; }
+  .study .speaker-grid li { display: grid; grid-template-columns: 1fr auto; column-gap: 12px; }
+  .study .speaker-grid .slot { grid-column: 2; grid-row: 1 / 4; align-self: center; margin: 0; }
+  .study:lang(ja) h1 { font-size: 9vw; }
+  .study .schedule-row:not(.break):not(.lunch) { grid-template-columns: 1fr; gap: 6px; }
+  .study .materials { grid-template-columns: 1fr; }
+}
+@media (max-width: 390px) {
+  .title-line { white-space: normal; }
+  .study .speaker-grid li { display: block; }
+  .study .speaker-grid .slot { margin-top: 6px; }
+}
