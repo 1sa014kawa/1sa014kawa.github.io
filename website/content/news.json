@@ -1,5 +1,23 @@
 [
   {
+    "id": "kot3-2026",
+    "date": "2026-12-12",
+    "site_languages": ["en", "ja"],
+    "url": "https://y-susuki.github.io/kot3/#speaker-isao-ishikawa",
+    "en": {
+      "label": "Invited talk",
+      "title": "Data-driven analysis of local analytic dynamics and its applications",
+      "description": "I gave an invited talk at KOT3, held in Kyoto University’s Clock Tower Centennial Hall. I showed how to use pullback operators on finite jet spaces to study local dynamics from data.",
+      "link_label": "KOT3 talk abstract"
+    },
+    "ja": {
+      "label": "招待講演",
+      "title": "KOT3で招待講演を行いました",
+      "description": "京都大学百周年時計台記念館で「Data-driven analysis of local analytic dynamics and its applications」と題し、有限ジェット空間上の引き戻し作用素を用いて、観測データから力学系の局所構造を解析する手法を紹介しました。",
+      "link_label": "KOT3の講演要旨"
+    }
+  },
+  {
     "id": "wlds2-2026",
     "date": "2026-11-27",
     "site_languages": ["en", "ja"],

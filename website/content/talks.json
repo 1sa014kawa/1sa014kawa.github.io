@@ -1,5 +1,15 @@
 [
   {
+    "category": "invited",
+    "title": "Data-driven analysis of local analytic dynamics and its applications",
+    "title_lang": "en",
+    "venue": "Koopman Operator Theory: Fundamentals, Approximations and Applications 3 (KOT3), Clock Tower Centennial Hall, Kyoto University",
+    "venue_ja": "Koopman Operator Theory: Fundamentals, Approximations and Applications 3（KOT3） · 京都大学百周年時計台記念館",
+    "date": "2026-12-12",
+    "site_languages": ["en", "ja"],
+    "url": "https://y-susuki.github.io/kot3/#speaker-isao-ishikawa"
+  },
+  {
     "category": "other",
     "title": "Koopman作用素の準同型性を用いたロバストな力学系の学習について",
     "title_lang": "ja",
