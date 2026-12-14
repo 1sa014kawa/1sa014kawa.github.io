@@ -2,6 +2,7 @@
 """Build the bilingual website using the Python standard library only."""
 from itertools import groupby
 from pathlib import Path
+import hashlib
 import html
 import json
 import re
@@ -10,6 +11,7 @@ from urllib.parse import quote, urlsplit
 
 ROOT = Path(__file__).resolve().parent
 DIST = ROOT / 'dist'
+CSS_VERSION = hashlib.sha256((ROOT / 'assets/style.css').read_bytes()).hexdigest()[:12]
 PROFILE = json.loads((ROOT / 'content/profile.json').read_text())
 TALKS = json.loads((ROOT / 'content/talks.json').read_text())
 SERVICE = json.loads((ROOT / 'content/service.json').read_text())
@@ -428,7 +430,7 @@ def render(lang, page):
     en = f'{prefix}{page}.html'
     ja = f'{"" if lang == "ja" else "ja/"}{page}.html'
     return f'''<!doctype html>
-<html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><title>{ESC(title)}</title><meta name="description" content="{ESC(PROFILE[lang]['research_intro'])}"><meta property="og:title" content="{ESC(title)}"><meta property="og:description" content="{ESC(PROFILE[lang]['research_intro'])}"><meta property="og:type" content="website"><link rel="alternate" hreflang="en" href="{en}"><link rel="alternate" hreflang="ja" href="{ja}"><link rel="alternate" hreflang="x-default" href="{en}"><link rel="icon" href="{prefix}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{prefix}assets/style.css"><script src="{prefix}assets/site.js" defer></script></head>
+<html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><title>{ESC(title)}</title><meta name="description" content="{ESC(PROFILE[lang]['research_intro'])}"><meta property="og:title" content="{ESC(title)}"><meta property="og:description" content="{ESC(PROFILE[lang]['research_intro'])}"><meta property="og:type" content="website"><link rel="alternate" hreflang="en" href="{en}"><link rel="alternate" hreflang="ja" href="{ja}"><link rel="alternate" hreflang="x-default" href="{en}"><link rel="icon" href="{prefix}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{prefix}assets/style.css?v={CSS_VERSION}"><script src="{prefix}assets/site.js" defer></script></head>
 <body><a class="skip-link" href="#main">{tr(lang, 'Skip to content', '本文へ移動')}</a>{header(lang, page)}<main id="main" class="wrap" tabindex="-1">{content}</main>
 <footer class="site-footer wrap"><p>© 2026 Isao Ishikawa</p><div class="footer-links"><a href="about.html#contact">{tr(lang, 'Contact', '連絡先')}</a><p>{tr(lang, 'Updated', '更新')} {PROFILE['updated']}</p></div></footer></body></html>'''
 

@@ -84,9 +84,9 @@ h3 { font-weight: 500; }
 .news-section .news-meta { padding-top: 2px; }
 .news-section .news-content h3 { font-size: 16px; line-height: 1.5; }
 .news-section .news-content p { margin-top: 4px; font-size: 13px; line-height: 1.65; }
-.news-section .news-photo { width: min(100%, 4rem); margin: 8px 0; }
+.news-section .news-photo { width: 64px; max-width: 100%; margin: 8px 0; }
 @media (min-width: 761px) {
-  .news-section .news-content:has(.news-photo) { display: grid; grid-template-columns: minmax(0, 1fr) 4rem; column-gap: 20px; align-content: start; }
+  .news-section .news-content:has(.news-photo) { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 20px; align-content: start; }
   .news-section .news-photo { grid-area: 1 / 2 / 4 / 3; align-self: start; margin: 0; }
 }
 .theme-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 30px; }
