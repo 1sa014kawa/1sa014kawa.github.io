@@ -249,6 +249,12 @@
     ]
   },
   "paper_notes": {
+    "XuIshikawa2027BackwardKolmogorov": {
+      "lead_author": {
+        "name": "Yuanchao Xu",
+        "url": "https://sites.google.com/view/yuanchao/home"
+      }
+    },
     "Ishikawa2024PushForwards": {
       "en": "A functional-analytic framework for approximating push-forwards from finitely many samples, with error estimates and applications to the reconstruction of vector fields.",
       "ja": "有限個のサンプルから押し出し作用素を近似する関数解析的な枠組みを構築し、誤差評価とベクトル場の復元への応用を扱っています。",

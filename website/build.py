@@ -132,9 +132,19 @@ def paper_links(p, lang):
     return result
 
 
+def author_link(author):
+    return f'<a href="{ESC(author["url"])}">{ESC(author["name"])}</a>'
+
+
 def publication(p, lang, note=False, resource=False, resource_info=None):
-    authors = ', '.join(p['author'].split(' and '))
-    authors_html = ESC(authors).replace('Isao Ishikawa', '<strong>Isao Ishikawa</strong>')
+    names = p['author'].split(' and ')
+    authors = ', '.join(names)
+    notes = PROFILE['paper_notes'].get(p['id'], {})
+    byline = ['<strong>Isao Ishikawa</strong>' if name == 'Isao Ishikawa' else ESC(name) for name in names]
+    if lead := notes.get('lead_author'):
+        role = tr(lang, ' (lead author)', '<span lang="ja">（主著者）</span>')
+        byline[names.index(lead['name'])] = author_link(lead) + role
+    authors_html = ', '.join(byline)
     fallback = tr(lang, 'Technical report', '技術報告') if p['type'] == 'techreport' else tr(lang, 'Preprint', 'プレプリント')
     venue = p.get('journal') or p.get('booktitle') or fallback
     details = p.get('volume', '')
@@ -143,7 +153,6 @@ def publication(p, lang, note=False, resource=False, resource_info=None):
     if p.get('series'): venue += f' · {p["series"]}'
     citation = f'{venue}{", " + details if details else ""} ({p["year"]}).'
     title = ESC(p['title'])
-    notes = PROFILE['paper_notes'].get(p['id'], {})
     explanation = f'<p class="paper-note">{ESC(notes[lang])}</p>' if note and lang in notes else ''
     content_lang = p.get('language', 'en')
     body = f'<h3 lang="{ESC(content_lang)}">{title}</h3><p class="authors" lang="{ESC(content_lang)}">{authors_html}</p><p class="venue">{ESC(citation)}</p><div class="paper-links">{paper_links(p, lang)}</div>{explanation}'
@@ -200,7 +209,12 @@ def news_row(item, lang):
                  f'width="160" height="{round(160 * int(image["height"]) / int(image["width"]))}" '
                  f'alt="{ESC(content["photo_alt"])}" loading="lazy"></a>')
 
-    description = f'<p>{ESC(content["description"])}</p>' if content.get('description') else ''
+    description = ESC(content.get('description', ''))
+    notes = PROFILE['paper_notes'].get(item.get('paper_id'), {})
+    if lead := notes.get('lead_author'):
+        description = description.replace(ESC(lead['name']), author_link(lead), 1)
+    if description:
+        description = f'<p>{description}</p>'
     url = content.get('url', item.get('url'))
     links = ''
     if url:
