@@ -141,9 +141,11 @@ def publication(p, lang, note=False, resource=False, resource_info=None):
     authors = ', '.join(names)
     notes = PROFILE['paper_notes'].get(p['id'], {})
     byline = ['<strong>Isao Ishikawa</strong>' if name == 'Isao Ishikawa' else ESC(name) for name in names]
-    if lead := notes.get('lead_author'):
-        role = tr(lang, ' (lead author)', '<span lang="ja">（主著者）</span>')
-        byline[names.index(lead['name'])] = author_link(lead) + role
+    if first := notes.get('first_author'):
+        if first['name'] != names[0]:
+            raise ValueError(f'First author does not match the bibliography: {p["id"]}')
+        role = tr(lang, ' (first author)', '<span lang="ja">（筆頭著者）</span>')
+        byline[0] = author_link(first) + role
     authors_html = ', '.join(byline)
     fallback = tr(lang, 'Technical report', '技術報告') if p['type'] == 'techreport' else tr(lang, 'Preprint', 'プレプリント')
     venue = p.get('journal') or p.get('booktitle') or fallback
@@ -211,8 +213,8 @@ def news_row(item, lang):
 
     description = ESC(content.get('description', ''))
     notes = PROFILE['paper_notes'].get(item.get('paper_id'), {})
-    if lead := notes.get('lead_author'):
-        description = description.replace(ESC(lead['name']), author_link(lead), 1)
+    if first := notes.get('first_author'):
+        description = description.replace(ESC(first['name']), author_link(first), 1)
     if description:
         description = f'<p>{description}</p>'
     url = content.get('url', item.get('url'))

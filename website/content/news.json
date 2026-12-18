@@ -9,13 +9,13 @@
     "en": {
       "label": "Accepted paper",
       "title": "Backward Kolmogorov Transport: Sampling Invariant Laws of Reversible Diffusions from Trajectory Data",
-      "description": "Our paper, with Yuanchao Xu as lead author, has been accepted at the International Conference on Learning Representations (ICLR 2027).",
+      "description": "Our paper, with Yuanchao Xu as first author, has been accepted at the International Conference on Learning Representations (ICLR 2027).",
       "link_label": "arXiv: 2609.32664"
     },
     "ja": {
       "label": "論文採択",
       "title": "Backward Kolmogorov Transport: Sampling Invariant Laws of Reversible Diffusions from Trajectory Data",
-      "description": "Yuanchao Xu氏を主著者とする私たちの論文が、国際会議ICLR 2027に採択されました。",
+      "description": "Yuanchao Xu氏を筆頭著者とする私たちの論文が、国際会議ICLR 2027に採択されました。",
       "link_label": "arXiv: 2609.32664"
     }
   },
